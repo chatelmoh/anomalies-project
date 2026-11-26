@@ -11,3 +11,10 @@ __pycache__/
 
 # VSCode
 .vscode/
+
+# Datos y resultados (pesan GB, no van a GitHub)
+data/
+work/
+*.part
+*.tif
+*.npz
