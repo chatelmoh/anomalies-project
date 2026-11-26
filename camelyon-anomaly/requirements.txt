@@ -1,0 +1,12 @@
+openslide-python>=1.4
+openslide-bin>=4.0      # trae la librería C de OpenSlide: no hace falta apt-get
+boto3
+numpy
+pandas
+opencv-python-headless
+pillow
+torch
+torchvision
+transformers
+scikit-learn
+matplotlib
